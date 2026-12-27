@@ -1,0 +1,11 @@
+# Preinstalled apps the installer offers to remove. They can be installed again from the Microsoft Store.
+Microsoft.BingNews
+Microsoft.BingSearch
+Microsoft.MicrosoftSolitaireCollection
+Microsoft.MicrosoftOfficeHub
+Microsoft.WindowsFeedbackHub
+Microsoft.PowerAutomateDesktop
+Microsoft.Todos
+Microsoft.GetHelp
+Microsoft.ZuneVideo
+Clipchamp.Clipchamp

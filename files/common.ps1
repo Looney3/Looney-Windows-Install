@@ -43,7 +43,8 @@ function Update-Look {
   $wp = (Get-Item 'HKCU:\Control Panel\Desktop').GetValue('WallPaper')
   [void][Looney.Native]::SystemParametersInfo(0x14, 0, "$wp", 3)               # wallpaper
   [void][Looney.Native]::SystemParametersInfo(0x57, 0, [NullString]::Value, 0)  # mouse pointers
-  $m = Get-Item 'HKCU:\Control Panel\Mouse'
+  [void][Looney.Native]::SystemParametersInfo(0x17, [int](Get-Item "HKCU:\Control Panel\Keyboard").GetValue("KeyboardDelay", 1), [NullString]::Value, 0)
+  $m = Get-Item "HKCU:\Control Panel\Mouse"
   [void][Looney.Native]::SystemParametersInfo(0x04, 0, [int[]]@([int]$m.GetValue('MouseThreshold1', 6), [int]$m.GetValue('MouseThreshold2', 10), [int]$m.GetValue('MouseSpeed', 1)), 0)
   $r = [UIntPtr]::Zero
   foreach ($a in 'ImmersiveColorSet', 'WindowsThemeElement') { [void][Looney.Native]::SendMessageTimeout([IntPtr]0xffff, 0x1A, [UIntPtr]::Zero, $a, 2, 3000, [ref]$r) }

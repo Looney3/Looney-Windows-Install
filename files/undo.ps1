@@ -15,6 +15,13 @@ foreach ($o in @(Read-Saved)) {
 }
 Update-Look
 Write-Host '    OK   old colours, wallpaper, pointer, sounds and settings are back' -ForegroundColor Green
+if (Test-Path (Join-Path $SaveDir "old-settings-admin.json")) {
+  Write-Host "         Windows asks for permission to undo the gaming tweaks: click Yes" -ForegroundColor Gray
+  try {
+    $a = Start-Process powershell.exe "-NoProfile -ExecutionPolicy Bypass -File `"$PSScriptRoot\tweaks-admin.ps1`" -Undo -SaveDir `"$SaveDir`"" -Verb RunAs -WindowStyle Hidden -PassThru -Wait
+    if ($a.ExitCode) { throw "code $($a.ExitCode)" }; Write-Host "    OK   gaming tweaks undone" -ForegroundColor Green
+  } catch { $bad++; Write-Host "    !!   The gaming tweaks were not undone. Run Undo again and click Yes." -ForegroundColor Yellow }
+}
 if (Test-Path $Marker) { Remove-Item $Home2 -Recurse -Force -ErrorAction SilentlyContinue; Write-Host '    OK   theme folder removed' -ForegroundColor Green }
 if ($bad -eq 0) {
   Remove-Item $SaveFile -Force

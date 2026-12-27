@@ -1,0 +1,81 @@
+# prefix|Japanese name|Romaji|SHOW|BIRTHDAY MM-DD, blank unless canon is certain  (the start of a picture's file name before the first "-"; unknown prefixes get no label)
+ais|アイズ・ヴァレンシュタイン|Ais Wallenstein|DANMACHI
+akame|アカメ|Akame|AKAME GA KILL!
+akiyama|秋山澪|Mio Akiyama|K-ON!|01-15
+ako|玉置亜子|Ako Tamaki|NETOGE NO YOME
+alya|アーリャ|Alya Kujou|ALYA SOMETIMES HIDES HER FEELINGS IN RUSSIAN
+aqua|アクア|Aqua|KONOSUBA
+asuka|アスカ・ラングレー|Asuka Langley|EVANGELION|12-04
+balalaika|バラライカ|Balalaika|BLACK LAGOON
+chiyuri|倉嶋千百合|Chiyuri Kurashima|ACCEL WORLD
+chizuru|水原千鶴|Chizuru Mizuhara|RENT-A-GIRLFRIEND
+darkness|ダクネス|Darkness|KONOSUBA
+eda|エダ|Eda|BLACK LAGOON
+elaina|イレイナ|Elaina|WANDERING WITCH
+emilia|エミリア|Emilia|RE:ZERO|09-23
+eriri|澤村・スペンサー・英梨々|Eriri Spencer Sawamura|SAEKANO
+hiyori|壱岐ひより|Hiyori Iki|NORAGAMI
+homura|暁美ほむら|Homura Akemi|MADOKA MAGICA
+ichika|中野一花|Ichika Nakano|THE QUINTESSENTIAL QUINTUPLETS|05-05
+iroha|一色いろは|Iroha Isshiki|MY TEEN ROMANTIC COMEDY SNAFU
+itsuki|中野五月|Itsuki Nakano|THE QUINTESSENTIAL QUINTUPLETS|05-05
+iwasawa|岩沢まさみ|Masami Iwasawa|ANGEL BEATS!
+kaguya|四宮かぐや|Kaguya Shinomiya|KAGUYA-SAMA: LOVE IS WAR|01-01
+kanade|立華かなで|Kanade Tachibana|ANGEL BEATS!
+kaori|宮園かをり|Kaori Miyazono|YOUR LIE IN APRIL
+kei|軽井沢恵|Kei Karuizawa|CLASSROOM OF THE ELITE
+kobeni|東山コベニ|Kobeni Higashiyama|CHAINSAW MAN
+komi|古見硝子|Shoko Komi|KOMI CAN'T COMMUNICATE
+kosaki|小野寺小咲|Kosaki Onodera|NISEKOI
+kouko|加賀香子|Kouko Kaga|GOLDEN TIME
+kousaka|高坂麗奈|Reina Kousaka|SOUND! EUPHONIUM
+kumiko|黄前久美子|Kumiko Oumae|SOUND! EUPHONIUM
+kurisu|牧瀬紅莉栖|Kurisu Makise|STEINS;GATE|07-25
+kuroyuki|黒雪姫|Kuroyukihime|ACCEL WORLD
+kurumi|時崎狂三|Kurumi Tokisaki|DATE A LIVE
+kyoko|佐倉杏子|Kyoko Sakura|MADOKA MAGICA
+kyou|藤林杏|Kyou Fujibayashi|CLANNAD
+mahiru|椎名真昼|Mahiru Shiina|THE ANGEL NEXT DOOR SPOILS ME ROTTEN
+mai|桜島麻衣|Mai Sakurajima|BUNNY GIRL SENPAI
+makima|マキマ|Makima|CHAINSAW MAN
+mami|七海麻美|Mami Nanami|RENT-A-GIRLFRIEND
+mamitomoe|巴マミ|Mami Tomoe|MADOKA MAGICA
+marin|喜多川海夢|Marin Kitagawa|MY DRESS-UP DARLING
+mashiro|椎名ましろ|Mashiro Shiina|THE PET GIRL OF SAKURASOU
+miko|伊井野ミコ|Miko Iino|KAGUYA-SAMA: LOVE IS WAR
+miku|中野三玖|Miku Nakano|THE QUINTESSENTIAL QUINTUPLETS|05-05
+mikuru|朝比奈みくる|Mikuru Asahina|HARUHI SUZUMIYA
+minene|雨流みねね|Minene Uryuu|THE FUTURE DIARY
+mini|八重森みに|Mini Yaemori|RENT-A-GIRLFRIEND
+mitsuha|宮水三葉|Mitsuha Miyamizu|YOUR NAME.
+miyo|斎森美世|Miyo Saimori|MY HAPPY MARRIAGE
+miyuki|司波深雪|Miyuki Shiba|THE IRREGULAR AT MAGIC HIGH SCHOOL
+nagato|長門有希|Yuki Nagato|HARUHI SUZUMIYA
+nagatoro|長瀞早瀬|Hayase Nagatoro|DON'T TOY WITH ME, MISS NAGATORO
+nagisa|古河渚|Nagisa Furukawa|CLANNAD|12-24
+nao|友利奈緒|Nao Tomori|CHARLOTTE
+narumi|桃瀬成海|Narumi Momose|WOTAKOI
+nino|中野二乃|Nino Nakano|THE QUINTESSENTIAL QUINTUPLETS|05-05
+nymph|ニンフ|Nymph|HEAVEN'S LOST PROPERTY
+origami|鳶一折紙|Origami Tobiichi|DATE A LIVE
+power|パワー|Power|CHAINSAW MAN
+rem|レム|Rem|RE:ZERO|02-02
+revy|レヴィ|Revy|BLACK LAGOON
+rikka|小鳥遊六花|Rikka Takanashi|LOVE, CHUNIBYO & OTHER DELUSIONS
+rin|遠坂凛|Rin Tohsaka|FATE|02-03
+roberta|ロベルタ|Roberta|BLACK LAGOON
+ruka|更科瑠夏|Ruka Sarashina|RENT-A-GIRLFRIEND
+sayaka|美樹さやか|Sayaka Miki|MADOKA MAGICA
+shera|シェラ|Shera L. Greenwood|HOW NOT TO SUMMON A DEMON LORD
+shikimori|式守|Shikimori|SHIKIMORI'S NOT JUST A CUTIE
+sumi|桜沢墨|Sumi Sakurasawa|RENT-A-GIRLFRIEND
+suzune|堀北鈴音|Suzune Horikita|CLASSROOM OF THE ELITE
+taiga|逢坂大河|Taiga Aisaka|TORADORA!
+tomoyo|坂上智代|Tomoyo Sakagami|CLANNAD
+yanami|八奈見杏菜|Anna Yanami|MAKEINE
+yotsuba|中野四葉|Yotsuba Nakano|THE QUINTESSENTIAL QUINTUPLETS|05-05
+yuigahama|由比ヶ浜結衣|Yui Yuigahama|MY TEEN ROMANTIC COMEDY SNAFU|06-18
+yukino|雪ノ下雪乃|Yukino Yukinoshita|MY TEEN ROMANTIC COMEDY SNAFU|01-03
+yukisuou|周防有希|Yuki Suou|ALYA SOMETIMES HIDES HER FEELINGS IN RUSSIAN
+yuno|我妻由乃|Yuno Gasai|THE FUTURE DIARY
+yurippe|仲村ゆり|Yuri Nakamura|ANGEL BEATS!

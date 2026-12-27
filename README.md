@@ -1,6 +1,6 @@
 # Looney Windows Install
 
-A black and silver look for **Windows 11**, with a new bar at the top, a new launcher, new mouse pointers and new sounds.
+A black and silver look for **Windows 11**, with a new bar at the top, a new launcher, black and white anime art, new mouse pointers, new sounds and gaming tweaks.
 Made so anyone can install it. **You only need to double-click one file.** One more double-click undoes it.
 
 ![The launcher](pictures/launcher.png)
@@ -40,7 +40,10 @@ Made so anyone can install it. **You only need to double-click one file.** One m
 ![The installer asking to start](pictures/installer-start.png)
 
 4. If Windows asks *"Do you want to allow this app to make changes?"*, click **Yes**. That is Microsoft's .NET or Visual C++ being installed.
-5. **Gamers question:** type **Y** if you want mouse acceleration off. Not sure? Type **N**.
+5. It asks three small questions. Type **Y** or **N** and press **Enter**:
+   - **Mouse acceleration off?** Good for shooters. Not sure? Type **N**.
+   - **Gaming and speed tweaks?** Recommended: type **Y**, then click **Yes** when Windows asks.
+   - **Remove preinstalled apps?** Takes out Solitaire, News, Clipchamp and similar. Not sure? Type **N**.
 6. **Extra apps:** type the numbers you want, or just press **Enter** for none.
 
 ![Choosing extra apps](pictures/installer-apps.png)
@@ -77,11 +80,7 @@ Made so anyone can install it. **You only need to double-click one file.** One m
 
 ![Mouse pointers](pictures/cursors.png)
 
-**Start screen**
-
-![Start screen](pictures/start-screen.png)
-
-The pictures use sample apps and made-up numbers.
+The pictures use sample apps and made-up numbers. Press **Ctrl + G** in the launcher for other girls.
 
 ### Handy keys
 
@@ -155,7 +154,8 @@ The pictures use sample apps and made-up numbers.
 2. Type **Y** and press **Enter**.
 3. Restart the PC.
 
-Your old wallpaper, colours, pointer, sounds and settings come back, and the normal taskbar too. Apps you picked, .NET and Visual C++ stay. You can remove them in **Settings > Apps**.
+Your old wallpaper, colours, pointer, sounds and settings come back, and the normal taskbar too. If you said yes to the gaming tweaks, Windows asks for permission once more: click **Yes**.
+Apps you picked, .NET and Visual C++ stay. You can remove them in **Settings > Apps**.
 
 ---
 
@@ -170,6 +170,8 @@ Your old wallpaper, colours, pointer, sounds and settings come back, and the nor
 | The bar is gone or frozen | Press **Ctrl + Shift + Esc**, click **Run new task**, type `%USERPROFILE%\Nocturne\app\Nocturne.exe`, press Enter |
 | The Windows taskbar is missing after Undo | Restart the PC |
 | The stick is not in the boot menu | Try another USB port, straight on the PC. Then make the stick again |
+| Edge says "Managed by your organization" | Normal. It comes from the tweak that turns off promos in Edge. Undo removes it |
+| I do not want the anime pictures | Close the bar, delete the folder `%USERPROFILE%\Nocturne\app\art`, restart the PC |
 | Windows Setup shows no drive | Your PC needs a storage driver. Look on the PC maker's website for "Intel RST driver" |
 
 Still stuck? Click **Issues** at the top of this page, then **New issue**. Write what you clicked and what the window said. Do not post passwords or private pictures.
@@ -182,12 +184,20 @@ Everything is for your user only, and **the old value is saved before every chan
 
 - **Look:** dark mode, silver accent colour, wallpaper, mouse pointers, sounds
 - **Bar:** the program *Nocturne* starts with Windows and hides the normal taskbar
-- **Speed and quiet:** Game Mode on, background game recording off, faster menus, Windows tips and ads off
+- **Games:** Game Mode on, background game recording off, no Game Bar pop-ups
+- **Quiet and private:** Windows tips and ads off, no web results in Windows search, less tracking
+- **Faster:** quicker menus and keyboard, no see-through effects
 - **Files:** file endings are shown (`photo.jpg` instead of `photo`)
-- **Only if you say yes:** mouse acceleration off, extra apps
+- **Only if you say yes:**
+  - mouse acceleration off
+  - gaming and speed tweaks for the whole PC: more CPU time for games, High performance power plan (not on laptops), Fast Startup off, usage reports to Microsoft off, no promos in Edge and search
+  - preinstalled apps removed (Undo does not bring these back, the Microsoft Store does)
+  - extra apps
 
 **It does not** turn off your antivirus, firewall, Windows Update or security prompts, and it does not touch your files, drivers, games or anti-cheat.
 
 Theme files go to `%USERPROFILE%\Nocturne`, the saved old settings to `%LOCALAPPDATA%\LooneyWindowsInstall`. Extra apps come from winget, Microsoft's own app installer.
+
+The anime pictures belong to their owners, see [CREDITS.md](CREDITS.md).
 
 This is a hobby project and comes without a guarantee. Back up important files first.
