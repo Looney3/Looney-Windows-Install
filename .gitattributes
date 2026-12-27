@@ -1,0 +1,8 @@
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+*.png binary
+*.dll binary
+*.exe binary
+*.ani binary
+*.cur binary
+*.wav binary

@@ -1,0 +1,11 @@
+# winget id | name shown in the list
+Valve.Steam | Steam
+EpicGames.EpicGamesLauncher | Epic Games Launcher
+Ubisoft.Connect | Ubisoft Connect
+RockstarGames.Launcher | Rockstar Games Launcher
+Discord.Discord | Discord
+Spotify.Spotify | Spotify
+Google.Chrome.EXE | Google Chrome
+Mozilla.Firefox | Firefox
+VideoLAN.VLC | VLC (plays any video)
+7zip.7zip | 7-Zip (opens zip files)
